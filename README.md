@@ -104,3 +104,7 @@ node scripts/build-offline.mjs _site && node scripts/stamp-sw.mjs _site local
   - It is a screening and teaching tool, not a certification method.
 - Live items are tagged with a keyword classifier, so expect occasional mis-tags.
 - Verify against primary sources in [NTRS](https://ntrs.nasa.gov) before making engineering decisions.
+
+## License
+
+Code: MIT License (see [LICENSE](LICENSE)). The self-hosted fonts in `assets/fonts/` keep their SIL Open Font License. NASA data and imagery remain the property of their providers and are used under their open-data terms.
